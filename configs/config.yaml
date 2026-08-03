@@ -1,0 +1,7 @@
+dataset_path: data/raw/student.csv
+
+model_path: models/trained/model.pkl
+
+random_state: 42
+
+test_size: 0.3
